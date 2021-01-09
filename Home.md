@@ -1,1 +1,24 @@
-Welcome to the mines-digital-trust wiki!
+# Mines Digital Trust  
+
+## Product Vision
+In support of producers of consumer goods and purchasers of mineral resources who desire to prove the responsible sourcing of mineral resources, as well as internal government learning regarding the community effort to establish a better way to find, issue, store and share trustworthy data via Verifiable Credentials, the Mines Digital Trust POC of issuing verified credentials for Mines Act Permits and any related observable data metrics of the mine site was initiated
+ 
+### What is the Mines Digital Trust team building?  
+The Mines Digital Trust project is building a proof of concept using a blockchain technology called Hyperledger to enable a handful of program areas within the BC Government to add a higher level of trust to their current business processes. To start with BC Registries issued a Verifiable Credential for every registered company in BC. This web application https://orgbook.gov.bc.ca/ constitutes a digital wallet that holds verified credentials from issuers like, for example, BC Registries or a permitting officer in the BC Government. Currently this is strictly for public information only.
+ 
+In this project we are looking to issue a few “verifiable credentials” into The Orgbook which will be linked to the existing registered businesses and provide a starting point for building a digital trust ecosystem. This ecosystem will grow into businesses holding their own credentials obtained from various issuers like BC Registries or WorksafeBC, and will allow for a new kind of business to business sharing of the information. One where they choose to share only the information they wish and without needing to go back to the issuer to get it or confirm its validity.
+ 
+### What is the goal of the proof of concept?  
+The purpose of this project is to explore the use of the hyperledger blockchain solution and verifiable credentials to build out a responsible sourcing assessment tool. If successful, further investment will be made to issue verifiable credentials of the data objects needed by industry to meet the increasing demands for responsible sourcing and traceability in the supply chain.
+ 
+### What will you do after the proof of concept?  
+In the long term we would like to issue these verifiable credentials and have organizations pull them down to their own digital wallets. Since the use of digital wallets is new and we needed a digital wallet in order to have a place to hold the credentials, we created a digital wallet to hold all the business registration credentials. As businesses start running their own digital wallets, they will be able to save them in their own digital wallet.
+ 
+### What is the point of all of this?  
+At its core this project is about identity.  Validating the identity of issuers of authorizations, permits, licences, and other relationships like membership, employment or accreditation.  With this validation of identity we can determine the origin of materials used to produce consumer goods and help to drive demand for products produced by companies striving for responsible sourcing.
+ 
+### Who is building the long term solution?  
+The BC Government recognizes that this goal will be successful only with the coordinated efforts of governments, industries and academia.
+ 
+### So how does it actually work?  
+The issuer of a credential has to run some software that can create a verifiable credential and the cryptographic keys, and be registered to be able to submit the credential to the Orgbook digital wallet. The issuer defines a set of attributes that will be submitted with the verifiable credential and used to provide context and explain the implications of its issuance. The issuer can then programmatically trigger a request from its parent software application each time it wishes to issue or revoke a credential. The cryptographic keys created with the hyperledger components are what go up on the blockchain ledger and enable proving who issued it.
