@@ -15,7 +15,13 @@ Documents can be revoked by the issuer, which causes an immediate voiding of the
 * Mines Act Permit Verifiable Credential  
 * GHG Emissions Verifiable Credentials  
 
-### Register with network  
+### Register with a network  
+Registration with a digital trust network is necessary to participate in the network that you are issuing, verifying and holding credentials in.
+
+#### Value to users  
+This gives members of the network the means of creating business to business connections that enable the exchange of trusted data in a way that they can rely on via a digital signature (i.e. a verifiable credential).   
+
+Each registered entity on a digital trust network is identified by a "Decentralized Identifier" (DID).
 
 ### Manage Business Partner Wallet  
 
