@@ -1,4 +1,4 @@
-## Digital Trust Features
+### Digital Trust Features
 
 | Feature List |
 | ------------ |
@@ -17,10 +17,10 @@
 | Add roles to Individuals |  
 | Send individuals notifications |  
 
-### Verifiable Credentials (VC) 
+## Verifiable Credentials (VC) 
 This is a document that is part of a network that is verifiable because you can confirm that who created or issued the document, you can confirm it hasn't been changed, you can confirm who the document belongs to, and you can confirmed that the document hasn't been cancelled or revoked. 
 
-#### Value to users  
+### Value to users  
 Trusted documents like this make the exchange of information easier. This allows us to stop doing manual verification checks (e.g. if a mine presents their permit VC instead of showing a printed PDF of a Mines Act Permit, a potentially old version, there is no need to go check with the Ministry regarding its validity).  
 
 It allows you to do a zero knowledge proof of a document. (e.g. you can let the requestor know that the GHG emissions are below a threshold without having to acknowledge the actual GHG metrics).  
@@ -29,11 +29,11 @@ Government issued documents can be verified between partners without having to g
 
 Documents can be revoked by the issuer, which causes an immediate voiding of the document. Any third party trying to check its validity will know that instant that the credential is no longer valid.  No notifications or system to system transactions are required.
 
-#### Issuing a verifiable credential to The Orgbook  
+### Issuing a verifiable credential to The Orgbook  
 * Mines Act Permit Verifiable Credential  
 * GHG Emissions Verifiable Credentials  
 
-### Register with a network  
+## Register with a network  
 Registration with a digital trust network is necessary to participate in the network that you are issuing, verifying and holding credentials in.
 
 #### Value to users  
@@ -41,27 +41,27 @@ This gives members of the network the means of creating business to business con
 
 Each registered entity on a digital trust network is identified by a "Decentralized Identifier" (DID).
 
-### Manage Business Partner Wallet  
+## Manage Business Partner Wallet  
 
-### Enter B2B Agreement  
+## Enter B2B Agreement  
 
-### Credential Request from Issuer  
+## Credential Request from Issuer  
 
-### Issue/Recieve Credentials from Connection  
+## Issue/Recieve Credentials from Connection  
 
-### Request information from a Connection  
+## Request information from a Connection  
 
-### Register for Supply Chain Tracking  
+## Register for Supply Chain Tracking  
 
-### Log Supply Chain Transactions  
+## Log Supply Chain Transactions  
 
-### View Supply Chain Transactions  
+## View Supply Chain Transactions  
 
-### Send business partner notifications  
+## Send business partner notifications  
 
-### Individual Registration  
+## Individual Registration  
 
-### Add roles to Individuals   
+## Add roles to Individuals   
 
-### Send individuals notifications   
+## Send individuals notifications   
 
