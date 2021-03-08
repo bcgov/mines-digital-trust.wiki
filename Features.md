@@ -36,12 +36,28 @@ Documents can be revoked by the issuer, which causes an immediate voiding of the
 ## Register with a network  
 Registration with a digital trust network is necessary to participate in the network that you are issuing, verifying and holding credentials in.
 
-#### Value to users  
+### Value to users  
 This gives members of the network the means of creating business to business connections that enable the exchange of trusted data in a way that they can rely on via a digital signature (i.e. a verifiable credential).   
 
 Each registered entity on a digital trust network is identified by a "Decentralized Identifier" (DID).
 
 ## Manage Business Partner Wallet  
+A web application that allows business partners to retrieve, exchange and verify documents. 
+
+### Value to users  
+This feature is used for 
+* issuing credentials, 
+* sharing proof of credentials to other business connections, 
+* viewing and verifying partner credentials, 
+* revoking credentials you have issued previously
+
+Government no longer has to facilitate these transactions on behalf of a Company. This puts businesses in control of their own data and documents and eliminates unnecessary bureaucracy.
+
+### Current way this is accomplished without the feature being available
+Currently there is nothing in their Digital Wallets from Government. Government is not aware of any clients who use digital wallets.  
+To allow a 3rd party to access your government issued permits or government held data, you would need to do one of the following:
+1. Submit a request for the information to be sent to that other 3rd party
+2. Set up that 3rd party as an authorized agent of your company, so they could request it directly
 
 ## Enter B2B Agreement  
 
