@@ -3,8 +3,8 @@
 | Feature List |
 | ------------ |
 | [Verifiable Credential](Features#verifiable-credentials-vc) |  
-| Register with network |  
-| Manage Business Partner Wallet |  
+| [Register with network](Features#register-with-a-network) |  
+| [Manage Business Partner Wallet](Features#manage-business-partner-wallet) |  
 | Enter B2B Agreement |  
 | Credential Request from Issuer |  
 | Issue/Recieve Credentials from Connection |  
