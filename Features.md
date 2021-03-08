@@ -1,4 +1,22 @@
 ## Digital Trust Features
+
+| Feature List |
+| ------------ |
+| [Verifiable Credential]() |  
+| Register with network |  
+| Manage Business Partner Wallet |  
+| Enter B2B Agreement |  
+| Credential Request from Issuer |  
+| Issue/Recieve Credentials from Connection |  
+| Request information from a Connection |  
+| Register for Supply Chain Tracking |  
+| Log Supply Chain Transactions |  
+| View Supply Chain Transactions |  
+| Send business partner notifications |  
+| Individual Registration |  
+| Add roles to Individuals |  
+| Send individuals notifications |  
+
 ### Verifiable Credentials (VC) 
 This is a document that is part of a network that is verifiable because you can confirm that who created or issued the document, you can confirm it hasn't been changed, you can confirm who the document belongs to, and you can confirmed that the document hasn't been cancelled or revoked. 
 
