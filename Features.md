@@ -2,7 +2,7 @@
 
 | Feature List |
 | ------------ |
-| [Verifiable Credential]() |  
+| [Verifiable Credential](Features#verifiable-credentials-vc) |  
 | Register with network |  
 | Manage Business Partner Wallet |  
 | Enter B2B Agreement |  
