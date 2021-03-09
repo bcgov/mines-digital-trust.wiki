@@ -12,7 +12,7 @@
 | [Register for Supply Chain Tracking](Features#Register-for-Supply-Chain-Tracking) |  
 | [Log Supply Chain Transactions](Features#Log-Supply-Chain-Transactions) |  
 | [View Supply Chain Transactions](Features#View-Supply-Chain-Transactions) |  
-| [Send business partner notifications](Features#) |  
+| [Send business partner notifications](Features#Send-business-partner-notifications) |  
 | [Individual Registration](Features#Individual-Registration) |  
 | [Add roles to Individuals](Features#Add-roles-to-Individuals) |  
 | [Send individuals notifications](Features#Send-individuals-notifications) |  
