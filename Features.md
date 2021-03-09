@@ -60,6 +60,16 @@ To allow a 3rd party to access your government issued permits or government held
 2. Set up that 3rd party as an authorized agent of your company, so they could request it directly
 
 ## Enter B2B Agreement  
+Organizations need to connect with each other before they can share verifiable credentials
+
+### Current way this is accomplished without the feature being available  
+Currently Government maintains a disparate collection of systems and databases modelled to track and enforce roles and permissions based on our limited knowledge of business to business relationships.  We rely on central registration of identity with BCeID to broker the b2b transactions where Government has a relatively small role with.   
+
+### Value to users
+* This feature enables two parties to share information directly (and privately) without the information having to pass through some other centralized service
+* The connection is direct between two parties allowing for trusted communication between the two
+* The choice of entering into an agreement is up to the two parties and is independent   
+* Registration processes can be done once for government and the rest of government can then trust the registration event (eg. If MegaMine Inc. issues credentials to its employee who is a mine manager, the employee can come to government app, present their mine manager credential, and government can trust that they work for MegaMine Inc. as a mine manager because of the credential) 
 
 ## Credential Request from Issuer  
 
