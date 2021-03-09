@@ -63,7 +63,7 @@ To allow a 3rd party to access your government issued permits or government held
 
 ## Credential Request from Issuer  
 
-## Issue/Recieve Credentials from Connection  
+## Issue or Receive Credentials from Connection  
 
 ## Request information from a Connection  
 
