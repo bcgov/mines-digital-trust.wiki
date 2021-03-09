@@ -96,53 +96,69 @@ e.g. At the ICBC office after you were told that your DL was ready, and you went
 ## Request information from a Connection  
 requesting one or more pieces of information that can be proven to be issued by a trusted source	
 
-###  Current way this is accomplished without the feature being available. 
+### Current way this is accomplished without the feature being available. 
 e.g. Think of a liquor store example where the cashier has to check that someone was over the legal age.  They simple show their DL and boom done. But instead try to do it without using any of their government issued credentials like the DL, Passport, or Birth Certificate. Instead you have to go login with your BCeID (assuming you have one already) to the "are they of legal age?" web application. You then submit a request to know if a person is over the legal age. The system then notifies the person that is trying to purchase liquor that they have a request to check that they are over the legal age. Click here to login and go through the verification process. Once the system has completed the verification process (video chat, bunch of personal questions, etc) the system then authorization the release of information to the liquor store cashier and the transaction completes. OK, next person in line, your turn.	
 
 ### Value to users
 to show proof of things like Permits, Certifications, memberships, or anything else you may hold in a digital wallet.  If person asking for it trusts the issuer then it will be accepted. As simply as is currently possible with proving your Age with a DL, except more secure, more privacy and harder to counterfeit.
 
-## Register for Supply Chain Tracking  
-
-## Log Supply Chain Transactions  
-
-## View Supply Chain Transactions  
-
 ## Send business partner notifications  
+Certain transactions may trigger notifications for users to approve/view/etc. verifiable credentials or data.	
+
+### Current way this is accomplished without the feature being available. 
+leverages SMTP servers, SMS services, Social network platforms and other system to system APIs like UK Notify or Common Hosted Email Service	
+
+### Value to users  
+A persistent secure connection between business partners allows them to exchange information without relying on SMTP Servers, SMS Service Providers or other central messaging portals. Eliminates the need for SMTP Servers and Email Services, SMS Text Messaging services and any other Social Networking platform where one company brokers all the messages between users.  
 
 ## Individual Registration  
+Create personal Verifiable Credentials to prove identity
 
-## Add roles to Individuals   
+### Current way this is accomplished without the feature being available. 
+Employees are issued an IDIR and are required to use that username password to login to everything. The username and password verification happens through the Common Logon Services which conduct verification against a central LDAP directory where access is control through siteminder services and firewall rules and security zones
+
+### Value to users  
+* Government can establish trust with Companies and when an employee of that company tries to login, they could present us with a credential that we can prove was issued by that company which we trust, and then we can give that user access as per business requirements to the system that asked for the proof. 
+* When using credentials for individuals you eliminate the use of IDIR and BCeID, and all its supporting authentication infrastructure.
+* This simplifies the system architecture of every single application in Government.
+* Removes our reliance on systems like WebADE for authorization and tracking which users are linked to which companies.
+* Managing who is an agent of your company is self-sovereign decision that can be made without notifying government.
+
+## Add roles to Individuals  
+allow for administration roles.  The business owner or Director of the organization will have the ability to assign roles and permissions to its employees for the management of credentials	
+
+### Current way this is accomplished without the feature being available. 
+This function is currently represented by the various administrative permissions management functions for all of the software applications across government.  For example if there was a role called "Mines Inspector" and 3 software applications had features for Mines Inspectors, then each system at login would need to check somewhere like an IDIR group that contains the list of all the Mines Inspectors.  But the systems might also have created their own groups within a database that they use instead.	
+
+### Value to users
+Restrict abilities of individuals within a company so they can self-serve better. Allows for the creation of roles like hiring manager who could issue a credential to the newly hired employees with all the relevant information about their employment, which they may be asked for by various establishments that want proof such as mortgage companies, banks, landlords, or universities.  
 
 ## Send individuals notifications   
+Send "sign-up" or other notifications to individuals	
+
+### Current way this is accomplished without the feature being available. 
+This is currently accomplished with email, sms, social networking platforms, or messaging APIs within systems	
+
+### Value to users  
+Messages between individuals can be conducted with digital trust. You can prove you received information from a trusted person. You can be certain that you are sending information to the right person. The information never goes through a central service where others such as database admins, or system admins may be able to access the data. 
 
 
 
-
-> Page under active editing
-
-Register for Supply Chain Tracking	
+# Research Areas 
+## Register for Supply Chain Tracking  
 Organizations register to have certain transactions made public to provide insight into their part of the supply chain.	
 
-nothing exists	
-
+### Value to users  
 Provide connection to track transactions and data which will then be tracked to provide transparency in the supply chain.
 
-Log Supply Chain Transactions	
+## Log Supply Chain Transactions  
 When supply chain related transactions occur, log them in the Supply Chain Registry	
 
-nothing exists	
-
+### Value to users  
 Provide visibility into supply chain
 
-View Supply Chain Transactions	
-Purchase and Sale of materials can be tracked in the form of a respective verifiable credential. These types of transactions can be highlighted and used as a supply chain linkage.	nothing exists	This ledger of transactions can be used to link the sale of goods to a destination, or can link the material of a consumer good to it's source component materials
-Send business partner notifications	Certain transactions may trigger notifications for users to approve/view/etc. verifiable credentials or data.	leverages SMTP servers, SMS services, Social network platforms and other system to system APIs like UK Notify or Common Hosted Email Service	"A persistent secure connection between business partners allows them to exchange information without relying on SMTP Servers, SMS Service Providers or other central messaging portals.  
-Eliminates the need for SMTP Servers and Email Services, SMS Text Messaging services and any other Social Networking platform where one company brokers all the messages between users."
-Individual Registration	Create personal Verifiable Credentials to prove identity	Employees are issued an IDIR and are required to use that username password to login to everything. The username and password verification happens through the Common Logon Services which conduct verification against a central LDAP directory where access is control through siteminder services and firewall rules and security zones	"Government can establish trust with Companies and when an employee of that company tries to login, they could present us with a credential that we can prove was issued by that company which we trust, and then we can give that user access as per business requirements to the system that asked for the proof. 
-When using credentials for individuals you eliminate the use of IDIR and BCeID, and all its supporting authentication infrastructure.
-This simplifies the system architecture of every single application in Government.
-Removes our reliance on systems like WebADE for authorization and tracking which users are linked to which companies.
-Managing who is an agent of your company is self-soveriegn decision that can be made without notifying government."
-Add roles to Individuals	allow for administration roles.  The business owner or Director of the organization will have the ability to assign roles and permissions to its employees for the management of credentials	This function is currently represented by the various administrative permissions management functions for all of the software applications across government.  For example if there was a role called "Mines Inspector" and 3 software applications had features for Mines Inspectors, then each system at login would need to check somewhere like an IDIR group that contains the list of all the Mines Inspectors.  But the systems might also have created their own groups within a database that they use instead.	Restrict abilities of individuals within a company so they can self-serve better. Allows for the creation of roles like hiring manager who could issue a credential to the newly hired employees with all the relevant information about their employment, which they may be asked for by various establishments that want proof such as mortgage companies, banks, landlords, or universities.
-Send individuals notifications	Send "sign-up" or other notifications to individuals	This is currently accomplished with email, sms, social networking platforms, or messaging APIs within systems	Messages between individuals can be conducted with digital trust. You can prove you received information from a trusted person. You can be certain that you are sending information to the right person. The information never goes through a central service where others such as database admins, or system admins may be able to access the data. 
+## View Supply Chain Transactions  
+Purchase and Sale of materials can be tracked in the form of a respective verifiable credential. These types of transactions can be highlighted and used as a supply chain linkage.
+
+### Value to users
+This ledger of transactions can be used to link the sale of goods to a destination, or can link the material of a consumer good to it's source component materials
