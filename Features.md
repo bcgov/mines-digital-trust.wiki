@@ -5,17 +5,17 @@
 | [Verifiable Credential](Features#verifiable-credentials-vc) |  
 | [Register with network](Features#register-with-a-network) |  
 | [Manage Business Partner Wallet](Features#manage-business-partner-wallet) |  
-| Enter B2B Agreement |  
-| Credential Request from Issuer |  
-| Issue/Recieve Credentials from Connection |  
-| Request information from a Connection |  
-| Register for Supply Chain Tracking |  
-| Log Supply Chain Transactions |  
-| View Supply Chain Transactions |  
-| Send business partner notifications |  
-| Individual Registration |  
-| Add roles to Individuals |  
-| Send individuals notifications |  
+| [Enter B2B Agreement](Features#Enter-B2B-Agreement) |  
+| [Credential Request from Issuer](Features#Credential-Request-from-Issuer) |  
+| [Issue or Receive Credentials from Connection](Features#Issue-or-Receive-Credentials-from-Connection) |  
+| [Request information from a Connection](Features#Request-information-from-a-Connection) |  
+| [Register for Supply Chain Tracking](Features#Register-for-Supply-Chain-Tracking) |  
+| [Log Supply Chain Transactions](Features#Log-Supply-Chain-Transactions) |  
+| [View Supply Chain Transactions](Features#View Supply Chain Transactions) |  
+| [Send business partner notifications](Features#) |  
+| [Individual Registration](Features#Individual-Registration) |  
+| [Add roles to Individuals](Features#Add-roles-to-Individuals) |  
+| [Send individuals notifications](Features#Send-individuals-notifications) |  
 
 ## Verifiable Credentials (VC) 
 This is a document that is part of a network that is verifiable because you can confirm that who created or issued the document, you can confirm it hasn't been changed, you can confirm who the document belongs to, and you can confirmed that the document hasn't been cancelled or revoked. 
