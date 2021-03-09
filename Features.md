@@ -11,7 +11,7 @@
 | [Request information from a Connection](Features#Request-information-from-a-Connection) |  
 | [Register for Supply Chain Tracking](Features#Register-for-Supply-Chain-Tracking) |  
 | [Log Supply Chain Transactions](Features#Log-Supply-Chain-Transactions) |  
-| [View Supply Chain Transactions](Features#View Supply Chain Transactions) |  
+| [View Supply Chain Transactions](Features#View-Supply-Chain-Transactions) |  
 | [Send business partner notifications](Features#) |  
 | [Individual Registration](Features#Individual-Registration) |  
 | [Add roles to Individuals](Features#Add-roles-to-Individuals) |  
