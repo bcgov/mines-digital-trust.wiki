@@ -87,7 +87,7 @@ e.g. ICBC could tell you that your driver's licence is ready for pick-up.  So yo
 Issue credentials to partners, and hold credentials from other business partners	
 
 ###  Current way this is accomplished without the feature being available. 
-With few exception the majority of things that could be done as a credential issued to the owner, are instead done as pdf copies of data that government chooses to hold, on behalf of the company or individual that owns it.	
+With few exception, the majority of authorization are pdf copies of data that government holds on behalf of the company or individual that the information is about.	
 
 ### Value to users
 Facilitates the exchange of digital credentials into private digital wallets
