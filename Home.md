@@ -1,7 +1,17 @@
 # Mines Digital Trust  
 ## About the Project  
 ### What is the product vision?  
-In support of producers of consumer goods and purchasers of mineral resources who desire to prove the responsible sourcing of mineral resources, as well as internal government learning regarding the community effort to establish a better way to find, issue, store and share trustworthy data via Verifiable Credentials, the Mines Digital Trust POC of issuing verified credentials for Mines Act Permits and any related observable data metrics of the mine site was initiated.
+
+```  
+ORIGINAL VISION:
+In support of producers of consumer goods and purchasers of mineral resources who desire to prove the responsible sourcing of mineral resources, as well as internal government learning regarding the community effort to establish a better way to find, issue, store and share trustworthy data via Verifiable Credentials, the Mines Digital Trust POC of issuing verified credentials for Mines Act Permits and any related observable data metrics of the mine site was initiated.  
+```  
+
+People want to know where things come from. Producers of mineral resources want to prove they are a responsible source. The purchasers of those mineral resources want to prove this to their customers. Establishing this provenance and related attribution is challenging. But, new technologies are available that enable this digital trust. It requires a community effort to improve how we exchange trustworthy data. Verifiable Credentials are one these technologies which will enable digital trust. We have created a team with members from Government, Industry and Academia. This team is our advisory committee on the Mines Digital Trust project. 
+We will test the results of using verifiable credentials to conduct business. We will measure the value of our ability to verify origin without checking with the issuer of the data. We are starting with verifiable credentials for the following categories: 
+* Mine Permit Authorizations  
+* Climate Change Reporting   
+* Health and Safety Protocols  
  
 ### What is the Mines Digital Trust team building?  
 The Mines Digital Trust project is building a proof of concept using a blockchain technology called Hyperledger to enable a handful of program areas within the BC Government to add a higher level of trust to their current business processes. To start with BC Registries issued a Verifiable Credential for every registered company in BC. This web application https://orgbook.gov.bc.ca/ constitutes a digital wallet that holds verified credentials from issuers like, for example, BC Registries or a permitting officer in the BC Government. Currently this is strictly for public information only.
