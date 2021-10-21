@@ -13,7 +13,7 @@ We will test the results of using verifiable credentials to conduct business. We
 * Climate Change Reporting   
 * Health and Safety Protocols  
  
-### What is the Mines Digital Trust team building?   
+### What is being done to achieve the vision?   
 ```  
 ORIGINAL VERSION:
 The Mines Digital Trust project is building a proof of concept using a blockchain technology called Hyperledger to enable a handful of program areas within the BC Government to add a higher level of trust to their current business processes. To start with BC Registries issued a Verifiable Credential for every registered company in BC. This web application https://orgbook.gov.bc.ca/ constitutes a digital wallet that holds verified credentials from issuers like, for example, BC Registries or a permitting officer in the BC Government. Currently this is strictly for public information only.  In this project we are looking to issue a few “verifiable credentials” into The Orgbook which will be linked to the existing registered businesses and provide a starting point for building a digital trust ecosystem. This ecosystem will grow into businesses holding their own credentials obtained from various issuers like BC Registries or WorksafeBC, and will allow for a new kind of business to business sharing of the information. One where they choose to share only the information they wish and without needing to go back to the issuer to get it or confirm its validity.  
