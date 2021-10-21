@@ -13,10 +13,21 @@ We will test the results of using verifiable credentials to conduct business. We
 * Climate Change Reporting   
 * Health and Safety Protocols  
  
-### What is the Mines Digital Trust team building?  
-The Mines Digital Trust project is building a proof of concept using a blockchain technology called Hyperledger to enable a handful of program areas within the BC Government to add a higher level of trust to their current business processes. To start with BC Registries issued a Verifiable Credential for every registered company in BC. This web application https://orgbook.gov.bc.ca/ constitutes a digital wallet that holds verified credentials from issuers like, for example, BC Registries or a permitting officer in the BC Government. Currently this is strictly for public information only.
- 
-In this project we are looking to issue a few “verifiable credentials” into The Orgbook which will be linked to the existing registered businesses and provide a starting point for building a digital trust ecosystem. This ecosystem will grow into businesses holding their own credentials obtained from various issuers like BC Registries or WorksafeBC, and will allow for a new kind of business to business sharing of the information. One where they choose to share only the information they wish and without needing to go back to the issuer to get it or confirm its validity.
+### What is the Mines Digital Trust team building?   
+```  
+ORIGINAL VERSION:
+The Mines Digital Trust project is building a proof of concept using a blockchain technology called Hyperledger to enable a handful of program areas within the BC Government to add a higher level of trust to their current business processes. To start with BC Registries issued a Verifiable Credential for every registered company in BC. This web application https://orgbook.gov.bc.ca/ constitutes a digital wallet that holds verified credentials from issuers like, for example, BC Registries or a permitting officer in the BC Government. Currently this is strictly for public information only.  In this project we are looking to issue a few “verifiable credentials” into The Orgbook which will be linked to the existing registered businesses and provide a starting point for building a digital trust ecosystem. This ecosystem will grow into businesses holding their own credentials obtained from various issuers like BC Registries or WorksafeBC, and will allow for a new kind of business to business sharing of the information. One where they choose to share only the information they wish and without needing to go back to the issuer to get it or confirm its validity.  
+```  
+The Mines Digital Trust team is using a blockchain-based technology called Hyperledger ARIES. It enables a higher level of trust, security and privacy for our business processes. A production example in use today is the web application https://orgbook.gov.bc.ca/. Within this the Provincial Government has issued verifiable credentials for every BC company.    
+Digital wallets holding verified credentials are special in their use of cryptography. These special digital wallets use blockchain to verify four elements of digital trust:  
+1. Who issued a credential?
+1. Who was the credential issued to?
+1. Check for any credential tampering
+1. Check if the issuer revoked the credential 
+The holder keeps all other credential data in a secure digital wallet, not on the blockchain.
+
+The Orgbook provided a starting point for building a digital trust ecosystem. The next step is to expand the ecosystem so businesses can hold, issue and verify credentials.  This creates a gold standard for trusted business to business information sharing. This new approach allows for selective disclosure. This means you can choose to limit the attributes you share to those required for the process. 
+Decentralized identity solutions allow businesses to automate credential verification. Furthermore, it removes call backs to the issuer.  
  
 ### What is the goal of the proof of concept?  
 The purpose of this project is to explore the use of the Hyperledger blockchain solution and verifiable credentials to build out a responsible sourcing assessment tool. If successful, further investment will be made to issue additional verifiable credentials for data objects needed by industry to meet the increasing demands for responsible sourcing and traceability in the supply chain.
