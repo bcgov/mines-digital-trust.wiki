@@ -23,7 +23,7 @@ Digital wallets holding verified credentials are special in their use of cryptog
 1. Who issued a credential?
 1. Who was the credential issued to?
 1. Check for any credential tampering
-1. Check if the issuer revoked the credential 
+1. Check if the issuer revoked the credential   
 The holder keeps all other credential data in a secure digital wallet, not on the blockchain.
 
 The Orgbook provided a starting point for building a digital trust ecosystem. The next step is to expand the ecosystem so businesses can hold, issue and verify credentials.  This creates a gold standard for trusted business to business information sharing. This new approach allows for selective disclosure. This means you can choose to limit the attributes you share to those required for the process. 
