@@ -1,16 +1,16 @@
 # Mines Digital Trust  
 ## About the Project  
 ### What is the product vision?  
-People want to know where things come from. Producers of mineral resources want to prove they are a responsible source. The purchasers of those mineral resources want to prove this to their customers. Establishing this provenance and related attribution is challenging. But, new technologies are available that enable this digital trust. It requires a community effort to improve how we exchange trustworthy data. Verifiable Credentials are one these technologies which will enable digital trust. We have created a team with members from Government, Industry and Academia. This team is our advisory committee on the Mines Digital Trust project. 
-We will test the results of using verifiable credentials to conduct business. We will measure the value of our ability to verify origin without checking with the issuer of the data. We are starting with verifiable credentials for the following categories: 
-* Mine Permit Authorizations  
-* Climate Change Reporting   
-* Health and Safety Protocols  
-
+People want to know where things come from. Producers of mineral resources want to prove they are a responsible source. The purchasers of those mineral resources want to prove this to their customers. Establishing this provenance and related attribution is challenging. But, new technologies are available that enable this digital trust. It requires a community effort to improve how we exchange trustworthy data. Verifiable Credentials are one these technologies which will enable digital trust.   
 ```  
 TLDR: In support of producers of consumer goods and purchasers of mineral resources who desire to prove the responsible sourcing of mineral resources, as well as internal government learning regarding the community effort to establish a better way to find, issue, store and share trustworthy data via Verifiable Credentials, the Mines Digital Trust POC of issuing verified credentials for Mines Act Permits and any related observable data metrics of the mine site was initiated.  
 ```  
 ### What is being done to achieve the vision?   
+We have created a team with members from Government, Industry and Academia. This team is our advisory committee on the Mines Digital Trust project.  The advisory committee is providing feedback on the value of using verifiable credentials to conduct business. We are starting with verifiable credentials for the following categories: 
+* Mine Permit Authorizations   
+* Climate Change Reporting   
+* Health and Safety Protocols   
+
 The Mines Digital Trust team is using a blockchain-based technology called Hyperledger ARIES. It enables a higher level of trust, security and privacy for our business processes. A production example in use today is the web application https://orgbook.gov.bc.ca/. Within this the Provincial Government has issued verifiable credentials for every BC company.    
 Digital wallets holding verified credentials are special in their use of cryptography. These special digital wallets use blockchain to verify four elements of digital trust:  
 1. Who issued a credential?
@@ -35,10 +35,18 @@ TLDR: The purpose of this project is to explore the use of the Hyperledger block
 ### What will you do after the proof of concept?  
 * The BC Government will issue verifiable credentials to the digital wallets of organizations.   
 * We will reengineer our wallet tools to support enterprise level performance and scalability.   
-* We will create system integration capabilities using APIs.  
+* We will create system integration capabilities using APIs.   
+
+### How will this solution change things from what we are doing today?  
+Today we either have a choice to take someone's word for it, or check back with a reference or source of authority.  Tomorrow's solution allows businesses to independently verify the following:  
+* The authenticity of data without checking with the issuer of the data   
+* The holder of the data was actually the person or company that it was given to  
+* The data has not changed since it was given to the holder  
+* There has been no revocation of the data and the holder is still permitted to use it   
+
 ### What is the point of all of this?  
-At its core this project is about identity.  Validating the identity of issuers of authorizations, permits, licences, and other relationships like membership, employment or accreditation.  With this validation of identity we can determine the origin of materials used to produce consumer goods and help to drive demand for products produced by companies striving for responsible sourcing.  
+At its core this project is about identity.  Validating the identity of people and businesses who desire to attest to any form of information. Some examples include authorizations, permits, licences, and other relationships like membership, employment or accreditation.  With this validation of identity we can be absolutely certain of the origin of information. If we trust the issuer of the data then we can conduct business transactions with confidence. We want to provide the ability to meet the demand for proof that products are made by companies striving for responsible sourcing.  
 ### Who is building the long term solution?   
 The BC Government recognizes that this goal will be successful only with the coordinated efforts of governments, industries and academia.  
 ### So how does it actually work?   
-The issuer of a credential has to run some software that can create a verifiable credential and the cryptographic keys, and be registered to be able to submit the credential to the Orgbook digital wallet. The issuer defines a set of attributes that will be submitted with the verifiable credential and used to provide context and explain the implications of its issuance. The issuer can then programmatically trigger a request from its parent software application each time it wishes to issue or revoke a credential. The cryptographic keys created with the hyperledger components are what go up on the blockchain ledger and enable proving who issued it.  
+The issuer of a credential has to run some software that can create a verifiable credential and the cryptographic keys, and be registered to be able to submit the credential to the OrgBook digital wallet. The issuer defines a set of attributes that will be submitted with the verifiable credential and used to provide context and explain the implications of its issuance. The issuer can then programmatically trigger a request from its parent software application each time it wishes to issue or revoke a credential. The cryptographic keys created with the Hyperledger components are what go up on the blockchain ledger and enable proving who issued it.  
