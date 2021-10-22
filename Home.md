@@ -59,12 +59,12 @@ There are four layers of technology needed. For each of those layers of technolo
 1. Using the published identity of another digital wallet you can create secure connections between the two
 1. Using the published identity of a credential you can create an entry in your digital wallet stating your intention to either issue that credential or request proof that someone else has been issued one of them
 1. With a secure connection established you can conduct credential transactions such as 
-* request credential  
-* issue credential  
-* request proof   
-* present proof   
-* request verification of self attested data  
-* send instant messages 
+   * request credential  
+   * issue credential  
+   * request proof   
+   * present proof   
+   * request verification of self attested data  
+   * send instant messages 
 1. Manage Templates for the Credentials you own or the Proof Requests you wish to ask for  
 
 For our project we are running a software product called the Business Partner Agent. It has to be registered to be allowed to create new types of credentials on the blockchain solution we are using called "Sovrin Mainnet".  The Business Partner Agent can issue credentials to other digital wallets that are using Hyperledger ARIES API for a communication protocol.  The Business Partner Agent can make specific connections directly to another digital wallet. These connections are secure and encrypted. The information flows through the internet but is not uploaded to any other centralized service.  The information stays encrypted the entire journey until it reaches the other wallet.  A small amount of public data is uploaded to the Sovrin Blockchain or distributed ledger.  
