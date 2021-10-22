@@ -54,6 +54,19 @@ TLDR: (For Issuing to OrgBook) The issuer of a credential has to run some softwa
 ```  
 There are four layers of technology needed. For each of those layers of technology there is an aspect of governance that is also required to be understand and managed.  This model can be view on the [Trust Over IP website](https://trustoverip.org/wp-content/toip-model/).   
 
+1. Register the identity of a digital wallet on the blockchain or distributed ledger
+1. Register the identity of a credential on the blockchain or distributed ledger
+1. Using the published identity of another digital wallet you can create secure connections between the two
+1. Using the published identity of a credential you can create an entry in your digital wallet stating your intention to either issue that credential or request proof that someone else has been issued one of them
+1. With a secure connection established you can conduct credential transactions such as 
+* request credential  
+* issue credential  
+* request proof   
+* present proof   
+* request verification of self attested data  
+* send instant messages 
+1. Manage Templates for the Credentials you own or the Proof Requests you wish to ask for  
+
 For our project we are running a software product called the Business Partner Agent. It has to be registered to be allowed to create new types of credentials on the blockchain solution we are using called "Sovrin Mainnet".  The Business Partner Agent can issue credentials to other digital wallets that are using Hyperledger ARIES API for a communication protocol.  The Business Partner Agent can make specific connections directly to another digital wallet. These connections are secure and encrypted. The information flows through the internet but is not uploaded to any other centralized service.  The information stays encrypted the entire journey until it reaches the other wallet.  A small amount of public data is uploaded to the Sovrin Blockchain or distributed ledger.  
 
 The data on the blockchain is limited to what is required to verify the identity of the issuer of a credential or what is published to allow for invitations to make a secure connection with another wallet.  All other information that would otherwise identify the actual names of businesses or contacts or any of the attributes of credentials are all stored in the encrypted wallets of each company ("off chain").  This highlights the purpose of Hyperledger ARIES to maximize privacy and security, enable decentralized identity, and to promote self-sovereignty of data.   
